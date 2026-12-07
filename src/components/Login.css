@@ -1,0 +1,37 @@
+.login-card {
+    width: 100%;
+    max-width: 520px;
+    background-color: #244741;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.login-card .form-control {
+    background-color: #8f9b98;
+    border: none;
+    border-radius: 6px;
+    color: #111;
+    padding: 0.7rem 0.9rem;
+}
+
+.login-card .form-control:focus {
+    background-color: #9fa9a7;
+    color: #111;
+    box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.2);
+}
+
+.btn-vinho {
+    background-color: #5c060c;
+    border-color: #5c060c;
+    color: #fff;
+    min-width: 110px;
+    padding: 0.55rem 1.25rem;
+    border-radius: 6px;
+}
+
+.btn-vinho:hover,
+.btn-vinho:focus {
+    background-color: #740810;
+    border-color: #740810;
+    color: #fff;
+}

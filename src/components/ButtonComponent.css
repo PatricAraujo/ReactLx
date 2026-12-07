@@ -1,0 +1,4 @@
+.btn.active,
+.active {
+  border: 2px solid rgb(0, 255, 13);
+}
