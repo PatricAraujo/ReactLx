@@ -57,7 +57,7 @@ export default function ViewPrendas() {
 
                                 {isAberta ? (
                                     <>
-                                        {/* verificação se há prendas na lista usando a constante dadosValidos*/}
+                                        {/* verificação se há prendas na lista */}
 
 
                                         {pessoa.prendas.length > 0 ? (
