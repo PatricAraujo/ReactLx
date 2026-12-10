@@ -36,10 +36,7 @@ const routes = createBrowserRouter([
 function App() {
 
   return <RouterProvider router={routes} />
-  return (
-    <>       
-    </>
-  )
+  
 }
 
 export default App
